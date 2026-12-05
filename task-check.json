@@ -1,0 +1,24 @@
+﻿{
+    "TaskName":  "HP Charge Control 80-50",
+    "TaskPath":  "\\",
+    "State":  "Running",
+    "Actions":  [
+                    {
+                        "Execute":  "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                        "Arguments":  "-NoProfile -NonInteractive -WindowStyle Hidden -ExecutionPolicy Bypass -File \"C:\\Program Files\\HPChargeController\\controller.ps1\" -EnableControl",
+                        "WorkingDirectory":  null
+                    }
+                ],
+    "Account":  {
+                    "UserId":  "SYSTEM",
+                    "LogonType":  5,
+                    "RunLevel":  1
+                },
+    "Triggers":  [
+                     {
+                         "Type":  "MSFT_TaskBootTrigger",
+                         "Enabled":  true,
+                         "Delay":  "PT30S"
+                     }
+                 ]
+}

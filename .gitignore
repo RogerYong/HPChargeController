@@ -1,0 +1,14 @@
+# Runtime state
+state.json
+state.json.*
+*.tmp
+*.corrupt-*
+
+# Local backups
+*.bak
+*.bak-*
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.vscode/
