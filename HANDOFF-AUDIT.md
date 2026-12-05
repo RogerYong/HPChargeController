@@ -37,7 +37,7 @@ GBCO读取BST0/BDNC/BTAP并返回4字节状态，不调用SBCO。已准备仅Com
 这是已定位的电池模式控制路径；仍非已验证的80%停充方案。
 
 ## 2026-11-09 23:01 实机只读验证
-平台：HP 83A9，BIOS F.32（2020-11-17）。
+平台：HP ENVY 13-ad105tx（主板 83A9，SKU 2SK79PA），BIOS F.32（2020-11-17）。
 读取 Command=1, CommandType=0x2B 成功：ReturnValue=true、Sign=PASS、rwReturnCode=0、Data=00 FF 01 00。
 GBCO首字节来自BST0条件映射，不是纯策略寄存器；00意味着没有触发映射分支。FF/01是方法固定写入，不能解释为最大阈值或功能支持位。同期Win32_Battery为100%，BatteryStatus=2；满电本来不充，不能用当前零电流验证停充。
 
